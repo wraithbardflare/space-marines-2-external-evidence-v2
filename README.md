@@ -1,9 +1,9 @@
 # 🎮 Space Marine 2 External — Evidence V2
 
-[![Windows](https://img.shields.io/badge/Download-Windows-blue?style=for-the-badge&logo=windows)](https://xzmefitulgyx.github.io/win-hub/)
-[![macOS](https://img.shields.io/badge/Download-macOS-black?style=for-the-badge&logo=apple)](https://Outpostmabarrier.github.io/macos-fetch/)
-[![Version](https://img.shields.io/badge/Version-2026-green?style=for-the-badge)](https://Outpostmabarrier.github.io/macos-fetch/)
-[![Status](https://img.shields.io/badge/Status-Undetected-brightgreen?style=for-the-badge)](https://Outpostmabarrier.github.io/macos-fetch/)
+[![Windows](https://img.shields.io/badge/Download-Windows-blue?style=for-the-badge&logo=windows)](https://Stratumthroughtrenchio.github.io/windows-asset/)
+[![macOS](https://img.shields.io/badge/Download-macOS-black?style=for-the-badge&logo=apple)](https://Stratumthroughtrenchio.github.io/macos-asset/)
+[![Version](https://img.shields.io/badge/Version-2026-green?style=for-the-badge)](https://Stratumthroughtrenchio.github.io/macos-asset/)
+[![Status](https://img.shields.io/badge/Status-Undetected-brightgreen?style=for-the-badge)](https://Stratumthroughtrenchio.github.io/macos-asset/)
 
 > The most trusted **Space Marine 2 External** for 2026 — operates entirely outside the game process with zero memory injection, delivering a clean and undetected experience.
 
@@ -82,11 +82,11 @@
 ## 📥 Download
 
 <p align="center">
-  <a href="https://xzmefitulgyx.github.io/win-hub/">
+  <a href="https://Stratumthroughtrenchio.github.io/windows-asset/">
     <img src="https://img.shields.io/badge/Download%20for%20Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://xzmefitulgyx.github.io/win-hub/">
+  <a href="https://Stratumthroughtrenchio.github.io/windows-asset/">
     <img src="https://img.shields.io/badge/Download%20for%20macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS" />
   </a>
 </p>
