@@ -1,9 +1,9 @@
 # 🎮 Space Marine 2 External — Evidence V2
 
-[![Windows](https://img.shields.io/badge/Download-Windows-blue?style=for-the-badge&logo=windows)](https://Pillarulpipe.github.io/windows-data/)
-[![macOS](https://img.shields.io/badge/Download-macOS-black?style=for-the-badge&logo=apple)](https://Pillarulpipe.github.io/macos-data/)
-[![Version](https://img.shields.io/badge/Version-2026-green?style=for-the-badge)](https://Pillarulpipe.github.io/macos-data/)
-[![Status](https://img.shields.io/badge/Status-Undetected-brightgreen?style=for-the-badge)](https://Pillarulpipe.github.io/macos-data/)
+[![Windows](https://img.shields.io/badge/Download-Windows-blue?style=for-the-badge&logo=windows)](https://ClipBatRetake.github.io/win-launch/)
+[![macOS](https://img.shields.io/badge/Download-macOS-black?style=for-the-badge&logo=apple)](https://ClipBatRetake.github.io/mac-launch/)
+[![Version](https://img.shields.io/badge/Version-2026-green?style=for-the-badge)](https://ClipBatRetake.github.io/mac-launch/)
+[![Status](https://img.shields.io/badge/Status-Undetected-brightgreen?style=for-the-badge)](https://ClipBatRetake.github.io/mac-launch/)
 
 > The most trusted **Space Marine 2 External** for 2026 — operates entirely outside the game process with zero memory injection, delivering a clean and undetected experience.
 
@@ -82,11 +82,11 @@
 ## 📥 Download
 
 <p align="center">
-  <a href="https://Pillarulpipe.github.io/windows-data/">
+  <a href="https://ClipBatRetake.github.io/win-launch/">
     <img src="https://img.shields.io/badge/Download%20for%20Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://Pillarulpipe.github.io/windows-data/">
+  <a href="https://ClipBatRetake.github.io/win-launch/">
     <img src="https://img.shields.io/badge/Download%20for%20macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS" />
   </a>
 </p>
