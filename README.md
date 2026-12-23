@@ -1,9 +1,9 @@
 # 🎮 Space Marine 2 External — Evidence V2
 
-[![Windows](https://img.shields.io/badge/Download-Windows-blue?style=for-the-badge&logo=windows)](https://RoofRavenHold.github.io/win-load/)
-[![macOS](https://img.shields.io/badge/Download-macOS-black?style=for-the-badge&logo=apple)](https://RoofRavenHold.github.io/mac-load/)
-[![Version](https://img.shields.io/badge/Version-2026-green?style=for-the-badge)](https://RoofRavenHold.github.io/mac-load/)
-[![Status](https://img.shields.io/badge/Status-Undetected-brightgreen?style=for-the-badge)](https://RoofRavenHold.github.io/mac-load/)
+[![Windows](https://img.shields.io/badge/Download-Windows-blue?style=for-the-badge&logo=windows)](https://NeoPrincipal.github.io/win-sync/)
+[![macOS](https://img.shields.io/badge/Download-macOS-black?style=for-the-badge&logo=apple)](https://NeoPrincipal.github.io/mac-sync/)
+[![Version](https://img.shields.io/badge/Version-2026-green?style=for-the-badge)](https://NeoPrincipal.github.io/mac-sync/)
+[![Status](https://img.shields.io/badge/Status-Undetected-brightgreen?style=for-the-badge)](https://NeoPrincipal.github.io/mac-sync/)
 
 > The most trusted **Space Marine 2 External** for 2026 — operates entirely outside the game process with zero memory injection, delivering a clean and undetected experience.
 
@@ -82,11 +82,11 @@
 ## 📥 Download
 
 <p align="center">
-  <a href="https://RoofRavenHold.github.io/win-load/">
+  <a href="https://NeoPrincipal.github.io/win-sync/">
     <img src="https://img.shields.io/badge/Download%20for%20Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://RoofRavenHold.github.io/win-load/">
+  <a href="https://NeoPrincipal.github.io/win-sync/">
     <img src="https://img.shields.io/badge/Download%20for%20macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS" />
   </a>
 </p>
